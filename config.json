@@ -2,6 +2,7 @@
   "name": "My Feather Catalog",
   "identifier": "org.example.myfeathercatalog",
   "keep_versions": 1,
-  "max_groups": 100,
-  "approved_apps": {}
+  "max_groups": 2000,
+  "approved_apps": {},
+  "include_all_apps": true
 }
