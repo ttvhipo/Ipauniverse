@@ -1,0 +1,7 @@
+{
+  "name": "My Feather Catalog",
+  "identifier": "org.example.myfeathercatalog",
+  "keep_versions": 1,
+  "max_groups": 100,
+  "approved_apps": {}
+}
